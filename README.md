@@ -35,3 +35,7 @@ Phase 1 probes → Phase 2 static scene → Phase 3 input → Phase 4 flight
 → Phase 5 game loop → Phase 6 packaging. Each rung ends in a verifier:
 a headless emulator run, a screenshot, or a tape round-trip. See
 design-spec §10.
+
+## Licence
+
+Copyright (c) 2026 Andrew Christison, under the MIT licence: see [LICENSE](LICENSE).
